@@ -1,0 +1,33 @@
+{
+  "name": "construction-company-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "autoprefixer": "^10.4.27",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.37.0",
+    "lucide-react": "^0.577.0",
+    "postcss": "^8.5.8",
+    "react-countup": "^6.5.3",
+    "react-hook-form": "^7.71.2",
+    "react-intersection-observer": "^10.0.3",
+    "react-router-dom": "^7.13.1",
+    "swiper": "^12.1.2",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  }
+}
