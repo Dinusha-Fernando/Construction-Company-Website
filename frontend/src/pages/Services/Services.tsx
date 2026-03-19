@@ -16,7 +16,7 @@ const Services = () => {
     <div className="pt-24 pb-24">
       {/* Header */}
       <section className="bg-secondary-dark py-24 text-white relative overflow-hidden">
-        <div className="absolute inset-0 opacity-20 bg-[url('/src/assets/service-industrial.png')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 opacity-20 bg-[url('/assets/service-industrial.png')] bg-cover bg-center"></div>
         <div className="container-custom relative z-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-6 drop-shadow-md text-white">Our Services</h1>
           <p className="text-gray-300 max-w-2xl mx-auto text-lg drop-shadow-sm">
@@ -38,7 +38,7 @@ const Services = () => {
       <section className="py-24 bg-primary/10">
         <div className="container-custom grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
            <img 
-            src="/src/assets/service-commercial.png" 
+            src="/assets/service-commercial.png" 
             className="rounded-3xl shadow-2xl" 
             alt="Safety standards" 
            />

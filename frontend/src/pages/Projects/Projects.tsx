@@ -5,12 +5,12 @@ import ProjectCard from '../../components/ProjectCard';
 const categories = ["All", "Residential", "Commercial", "Industrial", "Renovation"];
 
 const projectsData = [
-  { id: 1, image: "/src/assets/service-commercial.png", title: "Skyline Towers", location: "NYC", category: "Commercial" },
-  { id: 2, image: "/src/assets/service-residential.png", title: "Modern Haven", location: "CA", category: "Residential" },
-  { id: 3, image: "/src/assets/service-industrial.png", title: "Iron Works Factory", location: "London", category: "Industrial" },
-  { id: 4, image: "/src/assets/before-reno.png", title: "Vintage Restoration", location: "Paris", category: "Renovation" },
-  { id: 5, image: "/src/assets/hero.png", title: "Glass Emporium", location: "Tokyo", category: "Commercial" },
-  { id: 6, image: "/src/assets/about.png", title: "Coastal Estates", location: "Miami", category: "Residential" },
+  { id: 1, image: "/assets/service-commercial.png", title: "Skyline Towers", location: "NYC", category: "Commercial" },
+  { id: 2, image: "/assets/service-residential.png", title: "Modern Haven", location: "CA", category: "Residential" },
+  { id: 3, image: "/assets/service-industrial.png", title: "Iron Works Factory", location: "London", category: "Industrial" },
+  { id: 4, image: "/assets/before-reno.png", title: "Vintage Restoration", location: "Paris", category: "Renovation" },
+  { id: 5, image: "/assets/hero.png", title: "Glass Emporium", location: "Tokyo", category: "Commercial" },
+  { id: 6, image: "/assets/about.png", title: "Coastal Estates", location: "Miami", category: "Residential" },
 ];
 
 const Projects = () => {
@@ -23,7 +23,7 @@ const Projects = () => {
   return (
     <div className="pt-24 pb-24">
       <section className="bg-secondary-dark py-24 text-white relative overflow-hidden">
-        <div className="absolute inset-0 opacity-20 bg-[url('/src/assets/hero.png')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 opacity-20 bg-[url('/assets/hero.png')] bg-cover bg-center"></div>
         <div className="container-custom relative z-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-6 drop-shadow-md text-white">Our Portfolio</h1>
           <p className="text-gray-300 max-w-2xl mx-auto text-lg drop-shadow-sm px-4">

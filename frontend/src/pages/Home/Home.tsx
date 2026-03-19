@@ -14,9 +14,9 @@ const services = [
 ];
 
 const projects = [
-  { image: "/src/assets/service-commercial.png", title: "Luxury Sky Plaza", location: "New York, USA", category: "Commercial" },
-  { image: "/src/assets/service-residential.png", title: "Emerald Villa", location: "California, USA", category: "Residential" },
-  { image: "/src/assets/service-industrial.png", title: "Tech Hub District", location: "London, UK", category: "Industrial" },
+  { image: "/assets/service-commercial.png", title: "Luxury Sky Plaza", location: "New York, USA", category: "Commercial" },
+  { image: "/assets/service-residential.png", title: "Emerald Villa", location: "California, USA", category: "Residential" },
+  { image: "/assets/service-industrial.png", title: "Tech Hub District", location: "London, UK", category: "Industrial" },
 ];
 
 const testimonials = [
@@ -29,7 +29,7 @@ const Home = () => {
     <div className="relative">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/src/assets/hero.png')] bg-cover bg-center">
+        <div className="absolute inset-0 bg-[url('/assets/hero.png')] bg-cover bg-center">
           <div className="absolute inset-0 bg-secondary/70"></div>
         </div>
 
@@ -136,7 +136,7 @@ const Home = () => {
             className="relative"
           >
             <img 
-              src="/src/assets/about.png" 
+              src="/assets/about.png" 
               alt="Construction worker" 
               className="rounded-3xl shadow-2xl relative z-10"
             />
@@ -192,8 +192,8 @@ const Home = () => {
             </div>
           </div>
           <BeforeAfterSlider 
-            beforeImage="/src/assets/before-reno.png" 
-            afterImage="/src/assets/service-residential.png" 
+            beforeImage="/assets/before-reno.png" 
+            afterImage="/assets/service-residential.png" 
           />
         </div>
       </section>

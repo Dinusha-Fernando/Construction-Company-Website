@@ -15,9 +15,9 @@ const ProjectDetails = () => {
     client: "Global Real Estate Inc.",
     description: "A state-of-the-art commercial complex featuring energy-efficient systems, glass façades, and modern architectural aesthetics. This project was completed 2 months ahead of schedule and under budget.",
     images: [
-      "/src/assets/service-commercial.png",
-      "/src/assets/service-industrial.png",
-      "/src/assets/hero.png"
+      "/assets/service-commercial.png",
+      "/assets/service-industrial.png",
+      "/assets/hero.png"
     ]
   };
 

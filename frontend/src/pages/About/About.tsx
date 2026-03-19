@@ -21,7 +21,7 @@ const About = () => {
     <div className="pt-24 pb-24">
       {/* About Hero */}
       <section className="bg-secondary-dark py-24 text-white relative overflow-hidden">
-        <div className="absolute inset-0 opacity-20 bg-[url('/src/assets/about.png')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 opacity-20 bg-[url('/assets/about.png')] bg-cover bg-center"></div>
         <div className="container-custom relative z-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-6 drop-shadow-md text-white">About Our Company</h1>
           <p className="text-gray-300 max-w-2xl mx-auto text-lg drop-shadow-sm">
@@ -57,8 +57,8 @@ const About = () => {
         </div>
         
         <div className="grid grid-cols-2 gap-6 relative">
-          <img src="/src/assets/hero.png" className="rounded-3xl shadow-xl mt-12" alt="Construction" />
-          <img src="/src/assets/about.png" className="rounded-3xl shadow-xl -mt-12" alt="Planning" />
+          <img src="/assets/hero.png" className="rounded-3xl shadow-xl mt-12" alt="Construction" />
+          <img src="/assets/about.png" className="rounded-3xl shadow-xl -mt-12" alt="Planning" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white p-6 rounded-2xl shadow-2xl text-center">
             <p className="text-primary text-4xl font-extrabold italic">15+</p>
             <p className="text-gray-500 font-bold uppercase text-xs">Years of Success</p>

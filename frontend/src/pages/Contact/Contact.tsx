@@ -22,7 +22,7 @@ const Contact = () => {
     <div className="pt-24 pb-24">
       {/* Contact Hero */}
       <section className="bg-secondary-dark py-24 text-white relative overflow-hidden">
-        <div className="absolute inset-0 opacity-20 bg-[url('/src/assets/hero.png')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 opacity-20 bg-[url('/assets/hero.png')] bg-cover bg-center"></div>
         <div className="container-custom relative z-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-6 drop-shadow-md text-white">Contact Us</h1>
           <p className="text-gray-300 max-w-2xl mx-auto text-lg drop-shadow-sm">
